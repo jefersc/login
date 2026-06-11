@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nueva contraseña</title>
+    <link rel="stylesheet" href="estilos/estilo.css" />
+    <script type="module" src="js/reset.js"></script>
+  </head>
+  <body>
+    <div class="card">
+      <h1>Nueva contraseña</h1>
+      <p style="text-align:center; color:#555; margin-bottom:1rem; font-size:0.9rem;">
+        Ingresa tu nueva contraseña.
+      </p>
+      <div style="position: relative; width: 100%;">
+        <input type="password" id="newPassword" placeholder="Nueva contraseña" style="padding-right: 2.5rem; width: 100%;" />
+        <span
+          onclick="const i=document.getElementById('newPassword'); i.type=i.type==='password'?'text':'password'"
+          style="position: absolute; right: 0.75rem; top: 35%; transform: translateY(-50%); cursor: pointer; font-size: 1.2rem;">👁️</span>
+      </div>
+      <button id="btnReset" onclick="cambiarPassword()">
+        <span id="textoReset">Guardar contraseña</span>
+        <div id="spinnerReset" class="spinner"></div>
+      </button>
+      <p id="mensaje"></p>
+    </div>
+  </body>
+</html>

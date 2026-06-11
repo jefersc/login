@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recuperar contraseña</title>
+    <link rel="stylesheet" href="estilos/estilo.css" />
+    <script type="module" src="js/auth.js"></script>
+  </head>
+  <body>    
+    <div class="card">
+      <h1>Recuperar contraseña</h1>
+      <p style="text-align:center; color:#555; margin-bottom:1rem; font-size:0.9rem;">
+        Ingresa tu correo y te enviaremos un enlace para restablecer tu contraseña.
+      </p>
+      <input type="email" id="emailRecovery" placeholder="Correo electrónico" />
+      <button id="btnRecovery" onclick="recuperarPassword()">
+        <span id="textoRecovery">Enviar enlace</span>
+        <div id="spinnerRecovery" class="spinner"></div>
+      </button>
+      <p id="mensaje"></p>
+      <p style="text-align:center; margin-top:1rem; font-size:0.9rem;">
+        <a href="index.html">Volver al login</a>
+      </p>
+    </div>
+  </body>
+</html>

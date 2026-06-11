@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Iniciar Sesión</title>
+    <link rel="stylesheet" href="estilos/estilo.css" />
+    <script type="module" src="js/auth.js"></script>
+  </head>
+  <body>
+    <div class="card">
+      <h1>Iniciar sesión</h1>
+      <input type="email" id="email" placeholder="Correo electrónico" />
+      <p id="mensajeEmail"></p>
+      <input type="password" id="password" placeholder="Contraseña" />
+      <div style="display:flex; align-items:center; justify-content:center; gap:0.5rem; margin-bottom:1rem;">
+        <input type="checkbox" id="recordarme" style="margin:0; width:auto;" />
+        <label for="recordarme" style="font-size:0.9rem; color:#555; margin:0;">Recordarme</label>
+      </div>
+      <p style="text-align:right; font-size:0.85rem; margin-bottom:1rem;">
+        <a href="recovery.html">¿Olvidaste tu contraseña?</a>
+      </p>
+      <button id="btnLogin" onclick="login()">
+        <span id="textoLogin">Entrar</span>
+        <div id="spinnerLogin" class="spinner"></div>
+      </button>
+      <p style="text-align:center; margin-top:1rem; font-size:0.9rem;">
+        ¿No tienes cuenta? <a href="register.html">Regístrate</a>
+      </p>
+      <p id="mensaje"

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registro</title>
+    <link rel="stylesheet" href="estilos/estilo.css" />
+    <script type="module" src="js/auth.js"></script>
+  </head>
+  <body>
+    <div class="card">
+      <h1>Crear cuenta</h1>
+        <input type="email" id="email" placeholder="Correo electrónico" />
+        <p id="mensajeEmail"></p>
+      <div style="position: relative; width: 100%;">
+        <input type="password" id="password" placeholder="Contraseña" style="padding-right: 2.5rem; width: 100%;" />
+        <span
+          onclick="const i=document.getElementById('password'); i.type=i.type==='password'?'text':'password'"
+          style="position: absolute; right: 0.75rem; top: 35%; transform: translateY(-50%); cursor: pointer; font-size: 1.2rem;">👁️</span>
+      </div>
+      <button id="btnRegistrar" onclick="registrar()">
+        <span id="textoRegistrar">Registrarse</span>
+        <div id="spinnerRegistrar" class="spinner"></div>
+      </button>
+      <p id="mensaje"></p>
+      <p id="linkLogin" style="text-align:center; margin-top:1rem; font-size:0.9rem;">
+        ¿Ya tienes cuenta? <a href="index.html">Iniciar sesión</a>
+      </p>
+    </div>
+  </body>
+</html>
