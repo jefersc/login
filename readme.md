@@ -25,29 +25,32 @@ Sistema de autenticación completo construido con HTML, CSS y JavaScript Vanilla
 
 ## 📁 Estructura del proyecto
 
+```
 login/
-├── .env                  ← credenciales (no se sube a GitHub)
+├── .env
 ├── .gitignore
-├── index.html            ← pantalla de login
-├── register.html         ← pantalla de registro
-├── dashboard.html        ← página protegida post-login
-├── recovery.html         ← solicitar recuperación de contraseña
-├── reset.html            ← página para nueva contraseña
+├── index.html
+├── register.html
+├── dashboard.html
+├── recovery.html
+├── reset.html
 ├── favicon.ico
+├── package.json
 ├── js/
-│   ├── auth.js           ← lógica principal de autenticación
-│   ├── reset.js          ← lógica de reset de contraseña
-│   ├── spinner.js        ← funciones del spinner
-│   └── validacion.js     ← validación de email en tiempo real
+│   ├── auth.js
+│   ├── reset.js
+│   ├── spinner.js
+│   └── validacion.js
 └── estilos/
-├── estilo.css        ← estilos globales
-└── spinner.css       ← estilos del spinner
+    ├── estilo.css
+    └── spinner.css
+```
 
 ## 🚀 Correr localmente
 
 ### 1. Clona el repositorio
 ```bash
-git clone https://github.com/tu-usuario/login.git
+git clone https://github.com/jefersc/login.git
 cd login
 ```
 
@@ -59,12 +62,14 @@ npm install
 ### 3. Configura las variables de entorno
 Crea un archivo `.env` en la raíz con tus credenciales de Firebase:
 
+```env
 VITE_API_KEY=tu_api_key
 VITE_AUTH_DOMAIN=tu_proyecto.firebaseapp.com
 VITE_PROJECT_ID=tu_proyecto
 VITE_STORAGE_BUCKET=tu_proyecto.appspot.com
 VITE_MESSAGING_SENDER_ID=tu_sender_id
 VITE_APP_ID=tu_app_id
+```
 
 ### 4. Inicia el servidor local
 ```bash
